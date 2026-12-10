@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated": "2026-12-09 06:18:09",
-  "count": 44,
+  "updated": "2026-12-10 06:17:47",
+  "count": 45,
   "recs": [
     {
       "date": "20261008",
@@ -1279,118 +1279,20 @@
           "stop_loss": 42.69,
           "industry": "",
           "buy_type": "强势延续(B6)",
-          "reasons": {
-            "tech": "MA多头·MACD红柱加长·红5天·量比2.8·换手14.9%",
-            "fund": "ROE 24.6% · 净利同比 898%",
-            "msg": "快讯提及 0 次 · 无个股新闻"
-          },
+          "tier": "A",
+          "tier_name": "常规",
+          "buy_rank": 2,
+          "买点等级": "二等",
           "is_main": false,
           "pct": 6.04,
           "pct_chg": 6.04,
+          "pct_chg_5d": 18.7,
           "turnover": 14.86,
           "vol_ratio": 2.8,
-          "scores": {
-            "msg": 2,
-            "tech": 5,
-            "fund": 7.8
-          },
-          "scores_detail": {
-            "tech": [
-              {
-                "名称": "均线多头排列",
-                "得分": 2,
-                "满分": 4,
-                "说明": "均线尚未完全多头，形态偏弱"
-              },
-              {
-                "名称": "连续红盘",
-                "得分": 0.3,
-                "满分": 3,
-                "说明": "近 45 日内红盘 5 天（越长越强）"
-              },
-              {
-                "名称": "量能比",
-                "得分": 2.7,
-                "满分": 3,
-                "说明": "量比 2.8（1~3 倍为健康放量）"
-              },
-              {
-                "名称": "MACD金叉启动",
-                "得分": 0,
-                "满分": 0,
-                "加分": 0,
-                "说明": "5 日前 DIF 上穿 DEA（综合分额外 +2）"
-              },
-              {
-                "名称": "均线金叉",
-                "得分": 0,
-                "满分": 0,
-                "加分": 0,
-                "说明": "5 日前 MA5 上穿 MA10（综合分额外 +1）"
-              }
-            ],
-            "msg": [
-              {
-                "名称": "新闻热度",
-                "得分": 0,
-                "满分": 3,
-                "说明": "近 30 天相关新闻 0 条（无个股新闻）"
-              },
-              {
-                "名称": "情感倾向",
-                "得分": 2,
-                "满分": 4,
-                "说明": "正向词 - 负向词 = 0（利好词与利空词相抵后的净倾向）"
-              },
-              {
-                "名称": "快讯提及",
-                "得分": 0,
-                "满分": 3,
-                "说明": "快讯未提及"
-              }
-            ],
-            "fund": [
-              {
-                "名称": "ROE 净资产收益率",
-                "得分": 4,
-                "满分": 4,
-                "说明": "ROE 24.6%（10% 以上为优）"
-              },
-              {
-                "名称": "净利润同比",
-                "得分": 3,
-                "满分": 3,
-                "说明": "净利同比 898%（增速越快越高）"
-              },
-              {
-                "名称": "销售毛利率",
-                "得分": 0.8,
-                "满分": 2,
-                "说明": "毛利率 19.1%"
-              },
-              {
-                "名称": "估值合理性",
-                "得分": 0,
-                "满分": 1,
-                "说明": "市盈率数据缺失"
-              }
-            ],
-            "权重": {
-              "tech": 45,
-              "msg": 20,
-              "fund": 35
-            },
-            "加分": []
-          },
-          "pct_chg_5d": 18.7,
           "price": 53,
           "float_mv": 20307000000,
           "buyable": true,
-          "buyable_note": "未封板，可买入",
-          "buy_rank": 2,
-          "买点等级": "二等",
-          "等级名": "强势延续",
-          "等级补录": "买点反推"
+          "精简": 1
         }
       ]
     },
@@ -6903,6 +6805,177 @@
           "pct_chg_5d": 2.9,
           "price": 3.52,
           "float_mv": 11505000000,
+          "buyable": true,
+          "buyable_note": "未封板，可买入"
+        }
+      ]
+    },
+    {
+      "date": "20261210",
+      "gen_time": "2026-12-10 06:17:47",
+      "picks": [
+        {
+          "code": "002724",
+          "name": "海洋王",
+          "prob": 60.5,
+          "score": 5,
+          "buy_price": 10.13,
+          "stop_loss": 9.32,
+          "industry": "",
+          "buy_type": "强势延续(B6)",
+          "reasons": {
+            "形态": "MA多头·MACD红柱加长·红1天 · 形态加分 5 分"
+          },
+          "tier": "A",
+          "tier_name": "常规",
+          "共振": null,
+          "buy_rank": 2,
+          "买点等级": "二等",
+          "等级名": "强势延续",
+          "is_main": false,
+          "pct": 8.72,
+          "pct_chg": 8.72,
+          "turnover": 21.96,
+          "vol_ratio": 1.64,
+          "scores": null,
+          "scores_detail": {
+            "加分": []
+          },
+          "pct_chg_5d": 13.8,
+          "price": 11.35,
+          "float_mv": 6437000000,
+          "buyable": true,
+          "buyable_note": "未封板，可买入"
+        },
+        {
+          "code": "600882",
+          "name": "妙可蓝多",
+          "prob": 62.7,
+          "score": 7,
+          "buy_price": 19.53,
+          "stop_loss": 17.97,
+          "industry": "",
+          "buy_type": "底背离买(B5)",
+          "reasons": {
+            "形态": "MA多头·MACD红柱加长·红4天 · 形态加分 7 分"
+          },
+          "tier": "A",
+          "tier_name": "常规",
+          "共振": null,
+          "buy_rank": 3,
+          "买点等级": "三等",
+          "等级名": "底背离",
+          "is_main": false,
+          "pct": 3.35,
+          "pct_chg": 3.35,
+          "turnover": 2.57,
+          "vol_ratio": 1.09,
+          "scores": null,
+          "scores_detail": {
+            "加分": []
+          },
+          "pct_chg_5d": 18.3,
+          "price": 21.58,
+          "float_mv": 10972000000,
+          "buyable": true,
+          "buyable_note": "未封板，可买入"
+        },
+        {
+          "code": "003030",
+          "name": "祖名股份",
+          "prob": 62.7,
+          "score": 7,
+          "buy_price": 22.06,
+          "stop_loss": 20.3,
+          "industry": "",
+          "buy_type": "底背离买(B5)",
+          "reasons": {
+            "形态": "MA多头·MACD红柱加长·红3天 · 形态加分 7 分"
+          },
+          "tier": "A",
+          "tier_name": "常规",
+          "共振": null,
+          "buy_rank": 3,
+          "买点等级": "三等",
+          "等级名": "底背离",
+          "is_main": false,
+          "pct": 0.04,
+          "pct_chg": 0.04,
+          "turnover": 2.76,
+          "vol_ratio": 0.86,
+          "scores": null,
+          "scores_detail": {
+            "加分": []
+          },
+          "pct_chg_5d": 8.1,
+          "price": 23.36,
+          "float_mv": 1905999999.9999998,
+          "buyable": true,
+          "buyable_note": "未封板，可买入"
+        },
+        {
+          "code": "603365",
+          "name": "水星家纺",
+          "prob": 61.6,
+          "score": 6,
+          "buy_price": 15.87,
+          "stop_loss": 14.6,
+          "industry": "",
+          "buy_type": "底背离买(B5)",
+          "reasons": {
+            "形态": "MA多头·MACD红柱加长·红4天 · 形态加分 6 分"
+          },
+          "tier": "A",
+          "tier_name": "常规",
+          "共振": null,
+          "buy_rank": 3,
+          "买点等级": "三等",
+          "等级名": "底背离",
+          "is_main": false,
+          "pct": 2.07,
+          "pct_chg": 2.07,
+          "turnover": 0.55,
+          "vol_ratio": 0.86,
+          "scores": null,
+          "scores_detail": {
+            "加分": []
+          },
+          "pct_chg_5d": 8.6,
+          "price": 16.74,
+          "float_mv": 4371000000,
+          "buyable": true,
+          "buyable_note": "未封板，可买入"
+        },
+        {
+          "code": "601139",
+          "name": "深圳燃气",
+          "prob": 61.6,
+          "score": 6,
+          "buy_price": 6.38,
+          "stop_loss": 5.87,
+          "industry": "",
+          "buy_type": "底背离买(B5)",
+          "reasons": {
+            "形态": "MA多头·MACD红柱加长·红4天 · 形态加分 6 分"
+          },
+          "tier": "A",
+          "tier_name": "常规",
+          "共振": null,
+          "buy_rank": 3,
+          "买点等级": "三等",
+          "等级名": "底背离",
+          "is_main": false,
+          "pct": 0.16,
+          "pct_chg": 0.16,
+          "turnover": 0.48,
+          "vol_ratio": 0.77,
+          "scores": null,
+          "scores_detail": {
+            "加分": []
+          },
+          "pct_chg_5d": 2.9,
+          "price": 6.44,
+          "float_mv": 18526000000,
           "buyable": true,
           "buyable_note": "未封板，可买入"
         }
