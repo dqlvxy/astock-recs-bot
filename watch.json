@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated": "2026-12-18 12:26:28",
+  "updated": "2026-12-20 06:15:58",
   "items": [
     {
       "code": "588170",
@@ -8,7 +8,7 @@
       "price": 0.802,
       "chg": 0.12,
       "pct": 0.12,
-      "turnover": 13.41,
+      "turnover": 13.42,
       "vol_ratio": 0.79,
       "amt_yi": 99.95,
       "prob": {
@@ -601,7 +601,7 @@
       "price": 0.419,
       "chg": -2.1,
       "pct": -2.1,
-      "turnover": 11.18,
+      "turnover": 11.49,
       "vol_ratio": 1.07,
       "amt_yi": 29.87,
       "prob": {
