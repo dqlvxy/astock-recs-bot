@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated": "2026-12-18 12:25:27",
-  "count": 51,
+  "updated": "2026-12-21 06:17:46",
+  "count": 52,
   "recs": [
     {
       "date": "20261008",
@@ -1849,55 +1849,20 @@
           "stop_loss": 28.89,
           "industry": "",
           "buy_type": "双金共振(B7)",
-          "reasons": {
-            "形态": "MA多头·MACD红柱加长·红3天 · 形态加分 13 分 · 双金共振（日线+周线）"
-          },
           "tier": "S",
           "tier_name": "最高等级",
-          "共振": {
-            "翻红序": 3,
-            "前绿": 4,
-            "低位值": 15.7,
-            "聚合间距": 3.9,
-            "当前间距": 30.2,
-            "K": 47.4,
-            "D": 37.3,
-            "J": 67.5,
-            "周状态": "红柱延续",
-            "周翻红序": 0,
-            "周柱值": 0.469,
-            "周距零轴": 0,
-            "周低位值": 16.9,
-            "周聚合间距": 3.7,
-            "周当前间距": 12.5,
-            "周K": 36.2,
-            "周数": 65,
-            "周均线": null
-          },
+          "buy_rank": 1,
+          "买点等级": "一等",
           "is_main": false,
           "pct": -0.81,
           "pct_chg": -0.81,
+          "pct_chg_5d": 4.6,
           "turnover": 3.58,
           "vol_ratio": 1.05,
-          "scores": null,
-          "scores_detail": {
-            "加分": [
-              {
-                "名称": "双金共振（最高等级）",
-                "得分": 6,
-                "说明": "MACD 3 日前翻红（前有 4 根绿柱）· KDJ 低位 15.7 聚合至 3.9 后发散至 30.2（K 47.4 / D 37.3 / J 67.5）· 周线 MACD 红柱延续（柱 0.469）· 周 KDJ 低位 16.9 发散至 12.5"
-              }
-            ]
-          },
-          "pct_chg_5d": 4.6,
           "price": 31.75,
           "float_mv": 828999999.9999999,
           "buyable": true,
-          "buyable_note": "未封板，可买入",
-          "buy_rank": 1,
-          "买点等级": "一等",
-          "等级名": "双金共振",
-          "等级补录": "买点反推"
+          "精简": 1
         },
         {
           "code": "300092",
@@ -1908,55 +1873,20 @@
           "stop_loss": 9.4,
           "industry": "",
           "buy_type": "双金共振(B7)",
-          "reasons": {
-            "形态": "MA多头·MACD红柱加长·红3天 · 形态加分 9 分 · 双金共振（日线+周线）"
-          },
           "tier": "S",
           "tier_name": "最高等级",
-          "共振": {
-            "翻红序": 3,
-            "前绿": 16,
-            "低位值": 17.2,
-            "聚合间距": 0,
-            "当前间距": 50.2,
-            "K": 66.9,
-            "D": 50.1,
-            "J": 100.3,
-            "周状态": "刚翻红",
-            "周翻红序": 2,
-            "周柱值": 0.128,
-            "周距零轴": 0,
-            "周低位值": 19.1,
-            "周聚合间距": 4.9,
-            "周当前间距": 23.3,
-            "周K": 38.6,
-            "周数": 65,
-            "周均线": null
-          },
+          "buy_rank": 1,
+          "买点等级": "一等",
           "is_main": false,
           "pct": 5.16,
           "pct_chg": 5.16,
+          "pct_chg_5d": 11.3,
           "turnover": 3.66,
           "vol_ratio": 2.38,
-          "scores": null,
-          "scores_detail": {
-            "加分": [
-              {
-                "名称": "双金共振（最高等级）",
-                "得分": 6,
-                "说明": "MACD 3 日前翻红（前有 16 根绿柱）· KDJ 低位 17.2 聚合至 0 后发散至 50.2（K 66.9 / D 50.1 / J 100.3）· 周线 MACD 刚翻红（柱 0.128）· 周 KDJ 低位 19.1 发散至 23.3"
-              }
-            ]
-          },
-          "pct_chg_5d": 11.3,
           "price": 11,
           "float_mv": 2308000000,
           "buyable": true,
-          "buyable_note": "未封板，可买入",
-          "buy_rank": 1,
-          "买点等级": "一等",
-          "等级名": "双金共振",
-          "等级补录": "买点反推"
+          "精简": 1
         },
         {
           "code": "600540",
@@ -1967,30 +1897,20 @@
           "stop_loss": 3.91,
           "industry": "",
           "buy_type": "强势延续(B6)",
-          "reasons": {
-            "形态": "MA多头·MACD红柱加长·红2天 · 形态加分 6 分"
-          },
           "tier": "A",
           "tier_name": "常规",
-          "共振": null,
+          "buy_rank": 2,
+          "买点等级": "二等",
           "is_main": false,
           "pct": 8.73,
           "pct_chg": 8.73,
+          "pct_chg_5d": 23.6,
           "turnover": 31.22,
           "vol_ratio": 3.42,
-          "scores": null,
-          "scores_detail": {
-            "加分": []
-          },
-          "pct_chg_5d": 23.6,
           "price": 4.98,
           "float_mv": 2895000000,
           "buyable": true,
-          "buyable_note": "未封板，可买入",
-          "buy_rank": 2,
-          "买点等级": "二等",
-          "等级名": "强势延续",
-          "等级补录": "买点反推"
+          "精简": 1
         },
         {
           "code": "002766",
@@ -2001,30 +1921,20 @@
           "stop_loss": 3.79,
           "industry": "",
           "buy_type": "底背离买(B5)",
-          "reasons": {
-            "形态": "MA多头·MACD红柱加长·红4天 · 形态加分 7 分"
-          },
           "tier": "A",
           "tier_name": "常规",
-          "共振": null,
+          "buy_rank": 3,
+          "买点等级": "三等",
           "is_main": false,
           "pct": 0,
           "pct_chg": 0,
+          "pct_chg_5d": 2.2,
           "turnover": 1.41,
           "vol_ratio": 0.73,
-          "scores": null,
-          "scores_detail": {
-            "加分": []
-          },
-          "pct_chg_5d": 2.2,
           "price": 4.17,
           "float_mv": 3574000000,
           "buyable": true,
-          "buyable_note": "未封板，可买入",
-          "buy_rank": 3,
-          "买点等级": "三等",
-          "等级名": "底背离",
-          "等级补录": "买点反推"
+          "精简": 1
         },
         {
           "code": "300120",
@@ -2035,30 +1945,20 @@
           "stop_loss": 7.39,
           "industry": "",
           "buy_type": "底背离买(B5)",
-          "reasons": {
-            "形态": "MA多头·MACD红柱加长·红3天 · 形态加分 7 分"
-          },
           "tier": "A",
           "tier_name": "常规",
-          "共振": null,
+          "buy_rank": 3,
+          "买点等级": "三等",
           "is_main": false,
           "pct": 3.05,
           "pct_chg": 3.05,
+          "pct_chg_5d": 7.8,
           "turnover": 5.33,
           "vol_ratio": 0.66,
-          "scores": null,
-          "scores_detail": {
-            "加分": []
-          },
-          "pct_chg_5d": 7.8,
           "price": 8.45,
           "float_mv": 4465000000,
           "buyable": true,
-          "buyable_note": "未封板，可买入",
-          "buy_rank": 3,
-          "买点等级": "三等",
-          "等级名": "底背离",
-          "等级补录": "买点反推"
+          "精简": 1
         }
       ]
     },
@@ -6045,6 +5945,202 @@
           "pct_chg_5d": 6,
           "price": 9.14,
           "float_mv": 3929999999.9999995,
+          "buyable": true,
+          "buyable_note": "未封板，可买入"
+        }
+      ]
+    },
+    {
+      "date": "20261221",
+      "gen_time": "2026-12-21 06:17:46",
+      "picks": [
+        {
+          "code": "002861",
+          "name": "瀛通通讯",
+          "prob": 64.9,
+          "score": 9,
+          "buy_price": 11.9,
+          "stop_loss": 10.95,
+          "industry": "",
+          "buy_type": "双金共振(B7)",
+          "reasons": {
+            "形态": "MA多头·MACD红柱加长·红1天 · 形态加分 9 分 · 双金共振（日线+周线）"
+          },
+          "tier": "S",
+          "tier_name": "最高等级",
+          "共振": {
+            "翻红序": 1,
+            "前绿": 10,
+            "低位值": 15.9,
+            "聚合间距": 2.2,
+            "当前间距": 50.8,
+            "K": 58.2,
+            "D": 41.3,
+            "J": 92.1,
+            "周状态": "刚翻红",
+            "周翻红序": 1,
+            "周柱值": 0.114,
+            "周距零轴": 0,
+            "周低位值": 11.2,
+            "周聚合间距": 3.9,
+            "周当前间距": 9.3,
+            "周K": 30,
+            "周数": 65,
+            "周均线": null
+          },
+          "buy_rank": 1,
+          "买点等级": "一等",
+          "等级名": "双金共振",
+          "is_main": false,
+          "pct": 3.96,
+          "pct_chg": 3.96,
+          "turnover": 7.23,
+          "vol_ratio": 1.18,
+          "scores": null,
+          "scores_detail": {
+            "加分": [
+              {
+                "名称": "双金共振（最高等级）",
+                "得分": 6,
+                "说明": "MACD 1 日前翻红（前有 10 根绿柱）· KDJ 低位 15.9 聚合至 2.2 后发散至 50.8（K 58.2 / D 41.3 / J 92.1）· 周线 MACD 刚翻红（柱 0.114）· 周 KDJ 低位 11.2 发散至 9.3"
+              }
+            ]
+          },
+          "pct_chg_5d": 8.5,
+          "price": 12.61,
+          "float_mv": 1791000000,
+          "buyable": true,
+          "buyable_note": "未封板，可买入"
+        },
+        {
+          "code": "603109",
+          "name": "神驰机电",
+          "prob": 59.4,
+          "score": 4,
+          "buy_price": 17.05,
+          "stop_loss": 15.69,
+          "industry": "",
+          "buy_type": "强势延续(B6)",
+          "reasons": {
+            "形态": "MA多头·MACD红柱加长·红18天 · 形态加分 4 分"
+          },
+          "tier": "A",
+          "tier_name": "常规",
+          "共振": null,
+          "buy_rank": 2,
+          "买点等级": "二等",
+          "等级名": "强势延续",
+          "is_main": false,
+          "pct": 5.58,
+          "pct_chg": 5.58,
+          "turnover": 10.13,
+          "vol_ratio": 3.16,
+          "scores": null,
+          "scores_detail": {
+            "加分": []
+          },
+          "pct_chg_5d": 14.7,
+          "price": 18.92,
+          "float_mv": 3951000000,
+          "buyable": true,
+          "buyable_note": "未封板，可买入"
+        },
+        {
+          "code": "000572",
+          "name": "海马汽车",
+          "prob": 59.4,
+          "score": 4,
+          "buy_price": 3.12,
+          "stop_loss": 2.87,
+          "industry": "",
+          "buy_type": "底背离买(B5)",
+          "reasons": {
+            "形态": "MA多头·MACD红柱加长·红16天 · 形态加分 4 分"
+          },
+          "tier": "A",
+          "tier_name": "常规",
+          "共振": null,
+          "buy_rank": 3,
+          "买点等级": "三等",
+          "等级名": "底背离",
+          "is_main": false,
+          "pct": -2,
+          "pct_chg": -2,
+          "turnover": 15.14,
+          "vol_ratio": 1.76,
+          "scores": null,
+          "scores_detail": {
+            "加分": []
+          },
+          "pct_chg_5d": 10.6,
+          "price": 3.43,
+          "float_mv": 5633000000,
+          "buyable": true,
+          "buyable_note": "未封板，可买入"
+        },
+        {
+          "code": "000883",
+          "name": "湖北能源",
+          "prob": 58.3,
+          "score": 3,
+          "buy_price": 4.52,
+          "stop_loss": 4.16,
+          "industry": "",
+          "buy_type": "金叉买(B4)",
+          "reasons": {
+            "形态": "MA多头·MACD红柱加长·红1天 · 形态加分 3 分"
+          },
+          "tier": "A",
+          "tier_name": "常规",
+          "共振": null,
+          "buy_rank": 4,
+          "买点等级": "四等",
+          "等级名": "金叉",
+          "is_main": false,
+          "pct": 0.44,
+          "pct_chg": 0.44,
+          "turnover": 0.31,
+          "vol_ratio": 1.05,
+          "scores": null,
+          "scores_detail": {
+            "加分": []
+          },
+          "pct_chg_5d": 2,
+          "price": 4.57,
+          "float_mv": 29611000000,
+          "buyable": true,
+          "buyable_note": "未封板，可买入"
+        },
+        {
+          "code": "300354",
+          "name": "东华测试",
+          "prob": 58.3,
+          "score": 3,
+          "buy_price": 30.59,
+          "stop_loss": 28.14,
+          "industry": "",
+          "buy_type": "金叉买(B4)",
+          "reasons": {
+            "形态": "MA多头·MACD红柱加长·红1天 · 形态加分 3 分"
+          },
+          "tier": "A",
+          "tier_name": "常规",
+          "共振": null,
+          "buy_rank": 4,
+          "买点等级": "四等",
+          "等级名": "金叉",
+          "is_main": false,
+          "pct": 5.26,
+          "pct_chg": 5.26,
+          "turnover": 4.91,
+          "vol_ratio": 0.88,
+          "scores": null,
+          "scores_detail": {
+            "加分": []
+          },
+          "pct_chg_5d": 6.3,
+          "price": 31.4,
+          "float_mv": 2620000000,
           "buyable": true,
           "buyable_note": "未封板，可买入"
         }
