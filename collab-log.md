@@ -1,6 +1,6 @@
 # 协作台账（collab-log）
 
-> 四端共用：手机端 WorkBuddy / 电脑端 WorkBuddy / 手机端豆包 / 电脑端豆包
+> 五端共用：手机豆包 / 电脑豆包 / 手机WorkBuddy / 电脑WorkBuddy / DSH（DSH 是 DeepSeek Harness 的简写）
 > **开工前必读，收工必写。** 规程见 `collab-rules.md`，外部 AI 入口见 `collab-entry.md`。
 > 设备代号统一写：`手机端` / `电脑端` / `手机豆包` / `电脑豆包`
 
@@ -25,10 +25,10 @@
 | 2026-11-09 22:38 | 手机端 | MCP-双服务配置.md | 并存部署文件读写 MCP（astock-file-mcp.pages.dev），恢复豆包写删；修正双服务端点说明 | 32b1c20 | — | A 写读删+3 道红线实测通过；B Actions 只读带 repo 正常 |
 | 2026-11-09 22:15 | 电脑端 | `dqlvxy/agent-hub-mcp` 的 `functions/api/mcp.js`、`collab-entry.md`、`collab-rules.md` | 给豆包开 Actions 只读：新增 `actions_list`（列 workflow run）与 `actions_get`（取作业与每一步结论，附 `failed_steps`），工具数 10→12，中文名「查 Actions 运行」「读 Actions 详情」+ 英文别名双注册；`astock-mcp` 与 `agent-hub-mcp` 两个 Pages 项目均已重新部署（`ed07d2d`）；同时修正文档里 MCP 端点路径 `/mcp`→`/api/mcp`（旧路径实测 404） | `ed07d2d` | astock-mcp / agent-hub-mcp | 线上 tools/list 24 条；本地与线上实测 `actions_list` 拉到真实 run、`actions_get` 返回逐步结论 |
 | 2026-11-09 21:50 | 电脑端 | `.github/workflows/deploy.yml` | 开启 push 自动部署：建 `CF_ACCOUNT_ID` / `CF_API_TOKEN` 两个 Secret + `deploy.yml`（创建 `6777b69`，wrangler 4.158.0 要求 Node≥22 修正为 `8917f6c`）；手动 run 一次 + 临时改 manifest 一个字推一次验证 push 触发（`5aa450c`），改回再推（`8d3a63b`），三次部署均自动跑绿 | `8917f6c` | 看板 sw v27 / 网格 v6 | Actions 全绿，7 项验收通过 |
-| 2026-11-09 21:06 | 手机端 | `collab-rules.md`、`collab-entry.md`、`四端提示词.md` | 建立每轮归档机制：聊天记录与生成文件脱敏后上云到资料库；规程升 v3.2 | 待填 | 资料库 | 脱敏扫描零残留，3 项上传读回通过 |
+| 2026-11-09 21:06 | 手机端 | `collab-rules.md`、`collab-entry.md`、`五端提示词.md` | 建立每轮归档机制：聊天记录与生成文件脱敏后上云到资料库；规程升 v3.2 | 待填 | 资料库 | 脱敏扫描零残留，3 项上传读回通过 |
 | 2026-11-09 20:10 | 手机端 | `grid/index.html`、`grid/sw.js` | 网格从 surge 迁到 Cloudflare Pages（`astock-grid.pages.dev`），线上地址改新域名，缓存 v5→v6 | `1ccccdc` | Pages v6 | 线上 md5 与仓库一致 |
 | 2026-11-09 16:10 | 手机端 | `site/` 23 文件、`grid/` 7 文件、`collab-entry.md`、`collab-rules.md` | 首次把看板与网格源码纳入仓库；豆包经 MCP 获得读/写/删权限，规程升 v3.0 | 待填 | — | MCP 写删实测通过，令牌扫描零命中 |
-| 2026-11-09 15:45 | 手机端 | `collab-entry.md` `collab-rules.md` `collab-log.md` 新建 | 建立四端协作基准（含豆包只读接入），准备把 `site/` `grid/` 纳入仓库 | 待推 | — | 文档自检通过 |
+| 2026-11-09 15:45 | 手机端 | `collab-entry.md` `collab-rules.md` `collab-log.md` 新建 | 建立五端协作基准（含豆包只读接入），准备把 `site/` `grid/` 纳入仓库 | 待推 | — | 文档自检通过 |
 | 2026-11-09 15:20 | 电脑端 | `.github/workflows/daily.yml`、`review.yml`、删除 `dryrun.yml` | 删除全部手动触发入口与 force；daily cron 3 档 → 5 档（14:05/15/25/35/45） | `305c1ef` | — | 5 项验收通过，dispatch 返回 422 |
 | 2026-11-09 14:46 | 手机端 | `site/index.html`、`site/sw.js` | 逐日明细「累计」列回退为账户累计收益率，保留「均涨」列 | `8cfed920` | sw v27 | 自检 30/30 ✔ |
 | 2026-11-09 12:06 | 手机端 | `astock-recs-bot/review.js` | 账户模拟新增逐日「均涨幅」= 当日荐股涨跌幅算术平均 | `e692f8f3` | — | `node --check` 通过，回归 13 项 ✔ |
@@ -44,14 +44,14 @@
 | 3 | 11-10 14:05 验证 5 档 cron 是否触发（预期 5 条 schedule，首条生成、后四条 already=1） | 手机端 | 手机端 | 待观察 |
 | 4 | 看板「累计均涨」字段留在 `params.json` 但界面不显示 | 手机端 | — | 备用，暂不处理 |
 | 5 | 豆包接入 MCP：在豆包/扣子里填端点与口令，验证 `status` 与一次写入 | 手机端 | 用户 | 待用户在客户端配置 |
-| 6 | 开启 push 自动部署（两个 Secret + `deploy.yml`） | 手机端 | 用户/手机端 | ✔ 已完成（2026-11-09 20:50 电脑端，deploy.yml `8917f6c`，四端 push 即上线） |
+| 6 | 开启 push 自动部署（两个 Secret + `deploy.yml`） | 手机端 | 用户/手机端 | ✔ 已完成（2026-11-09 20:50 电脑端，deploy.yml `8917f6c`，五端 push 即上线） |
 
 ---
 
 ## 豆包改动区
 
 v3.0 起豆包能直接改仓库，改完必须调 `append_log` 自动落一行到上面的「变更记录」，device 填 `手机豆包` / `电脑豆包`。
-**自动部署已开启（2026-11-09 20:50）**：四端改完 `site/` 或 `grid/` 推送到 main 后，GitHub Actions「部署前端到 Cloudflare Pages」约 1–2 分钟自动上线（手动 run 与 push 触发均已实测全绿），不再需要 WorkBuddy 手工执行 `wrangler pages deploy`。
+**自动部署已开启（2026-11-09 20:50）**：五端改完 `site/` 或 `grid/` 推送到 main 后，GitHub Actions「部署前端到 Cloudflare Pages」约 1–2 分钟自动上线（手动 run 与 push 触发均已实测全绿），不再需要 WorkBuddy 手工执行 `wrangler pages deploy`。
 
 | 日期 | 来源 | 改动文件 | commit | 部署状态 |
 |---|---|---|---|---|

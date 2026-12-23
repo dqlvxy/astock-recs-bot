@@ -61,7 +61,7 @@ astock-recs-bot/                仓库根
 | 账户模拟（5 万本金 / 1 万每票） | 净收益 -6.75%，最大回撤 -12.91%，费用吃掉毛利约 45.8% |
 | CI 触发方式 | **仅 cron，无任何手动入口**（dispatch 返回 422） |
 
-## 五、四端权限（v3.0 起豆包与 WorkBuddy 同级）
+## 五、五端权限（v3.0 起豆包与 WorkBuddy 同级）
 
 | 端 | 读 | 写 | 删 | 部署 | 改 CI |
 |---|---|---|---|---|---|
@@ -70,8 +70,8 @@ astock-recs-bot/                仓库根
 | 电脑端豆包 | ✔ | ✔ | ✔ | 自动 | ✘ |
 | 手机端豆包 | ✔ | ✔ | ✔ | 自动 | ✘ |
 
-**部署：已开启，四端 push 即上线**（2026-11-09 20:50，`deploy.yml` `8917f6c`，见 `collab-log.md` 变更记录）：
-- 四端改完 `site/` 或 `grid/` 推送到 main 后，GitHub Actions「部署前端到 Cloudflare Pages」约 1–2 分钟自动上线，谁改都一样，无需再请 WorkBuddy 手工 `wrangler pages deploy`。
+**部署：已开启，五端 push 即上线**（2026-11-09 20:50，`deploy.yml` `8917f6c`，见 `collab-log.md` 变更记录）：
+- 五端改完 `site/` 或 `grid/` 推送到 main 后，GitHub Actions「部署前端到 Cloudflare Pages」约 1–2 分钟自动上线，谁改都一样，无需再请 WorkBuddy 手工 `wrangler pages deploy`。
 - 手动补跑入口仍在：Actions →「部署前端到 Cloudflare Pages」→ Run workflow，只部署前端，不影响荐股定时任务。
 
 **唯一硬差异**：不能改 `.github/workflows/**`（服务端硬拦，普通令牌也拦）。
@@ -178,6 +178,6 @@ status  →  list_dir(相关目录)  →  read_file(要改的文件)  →  write
 
 ## 九、每轮归档（v3.2 起）
 
-每一轮对话结束后，聊天记录与本轮生成的文件会自动归档到资料库「四端协同 · 产出」文件夹（私有）。
+每一轮对话结束后，聊天记录与本轮生成的文件会自动归档到资料库「五端协同 · 产出」文件夹（私有）。
 规则全文《astock · 每轮归档规则》也在同一文件夹。要查历史或拿文件，按日期找对应文档与产物包。
 凭证类信息脱敏后才入库；公开仓库不放聊天原文。发现某轮漏归档，说一句「这轮没归档」即可补做。
