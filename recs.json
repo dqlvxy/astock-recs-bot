@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated": "2026-12-23 06:17:57",
-  "count": 54,
+  "updated": "2026-12-24 06:17:23",
+  "count": 55,
   "recs": [
     {
       "date": "20261008",
@@ -2227,29 +2227,20 @@
           "stop_loss": 8.2,
           "industry": "",
           "buy_type": "强势延续(B6)",
-          "reasons": {
-            "形态": "MA多头·MACD红柱加长·红2天 · 形态加分 6 分"
-          },
           "tier": "A",
           "tier_name": "常规",
-          "共振": null,
           "buy_rank": 2,
           "买点等级": "二等",
-          "等级名": "强势延续",
           "is_main": false,
           "pct": 5.73,
           "pct_chg": 5.73,
+          "pct_chg_5d": 16.5,
           "turnover": 9.49,
           "vol_ratio": 3.51,
-          "scores": null,
-          "scores_detail": {
-            "加分": []
-          },
-          "pct_chg_5d": 16.5,
           "price": 10.33,
           "float_mv": 4298000000,
           "buyable": true,
-          "buyable_note": "未封板，可买入"
+          "精简": 1
         },
         {
           "code": "600642",
@@ -2260,29 +2251,20 @@
           "stop_loss": 8.36,
           "industry": "",
           "buy_type": "底背离买(B5)",
-          "reasons": {
-            "形态": "MA多头·MACD红柱加长·红2天 · 形态加分 7 分"
-          },
           "tier": "A",
           "tier_name": "常规",
-          "共振": null,
           "buy_rank": 3,
           "买点等级": "三等",
-          "等级名": "底背离",
           "is_main": false,
           "pct": -0.11,
           "pct_chg": -0.11,
+          "pct_chg_5d": 1.8,
           "turnover": 0.31,
           "vol_ratio": 0.97,
-          "scores": null,
-          "scores_detail": {
-            "加分": []
-          },
-          "pct_chg_5d": 1.8,
           "price": 9.12,
           "float_mv": 44634000000,
           "buyable": true,
-          "buyable_note": "未封板，可买入"
+          "精简": 1
         },
         {
           "code": "002425",
@@ -2293,29 +2275,20 @@
           "stop_loss": 3.07,
           "industry": "",
           "buy_type": "底背离买(B5)",
-          "reasons": {
-            "形态": "MA多头·MACD红柱加长·红3天 · 形态加分 7 分"
-          },
           "tier": "A",
           "tier_name": "常规",
-          "共振": null,
           "buy_rank": 3,
           "买点等级": "三等",
-          "等级名": "底背离",
           "is_main": false,
           "pct": -4.44,
           "pct_chg": -4.44,
+          "pct_chg_5d": 10.9,
           "turnover": 20.91,
           "vol_ratio": 3.05,
-          "scores": null,
-          "scores_detail": {
-            "加分": []
-          },
-          "pct_chg_5d": 10.9,
           "price": 3.66,
           "float_mv": 3368000000,
           "buyable": true,
-          "buyable_note": "未封板，可买入"
+          "精简": 1
         }
       ]
     },
@@ -6195,6 +6168,117 @@
           "pct_chg_5d": 5.1,
           "price": 8.72,
           "float_mv": 31457000000,
+          "buyable": true,
+          "buyable_note": "未封板，可买入"
+        }
+      ]
+    },
+    {
+      "date": "20261224",
+      "gen_time": "2026-12-24 06:17:23",
+      "picks": [
+        {
+          "code": "003012",
+          "name": "东鹏控股",
+          "prob": 63.8,
+          "score": 8,
+          "buy_price": 4.27,
+          "stop_loss": 3.93,
+          "industry": "",
+          "buy_type": "底背离买(B5)",
+          "reasons": {
+            "形态": "MA多头·MACD红柱加长·红14天·涨停回调(1日内涨停,缩量16%) · 形态加分 8 分"
+          },
+          "tier": "A",
+          "tier_name": "常规",
+          "共振": null,
+          "buy_rank": 3,
+          "买点等级": "三等",
+          "等级名": "底背离",
+          "is_main": false,
+          "pct": -2.97,
+          "pct_chg": -2.97,
+          "turnover": 2.83,
+          "vol_ratio": 2.2,
+          "scores": null,
+          "scores_detail": {
+            "加分": [
+              {
+                "名称": "涨停回调形态",
+                "得分": 3,
+                "说明": "B3 强势回踩，综合分额外加权"
+              }
+            ]
+          },
+          "pct_chg_5d": 12.8,
+          "price": 4.57,
+          "float_mv": 5185000000,
+          "buyable": true,
+          "buyable_note": "未封板，可买入"
+        },
+        {
+          "code": "600632",
+          "name": "华联商厦",
+          "prob": 58.3,
+          "score": 3,
+          "buy_price": 9.1,
+          "stop_loss": 8.37,
+          "industry": "",
+          "buy_type": "金叉买(B4)",
+          "reasons": {
+            "形态": "MA多头·MACD红柱加长·红3天 · 形态加分 3 分"
+          },
+          "tier": "A",
+          "tier_name": "常规",
+          "共振": null,
+          "buy_rank": 4,
+          "买点等级": "四等",
+          "等级名": "金叉",
+          "is_main": false,
+          "pct": 0,
+          "pct_chg": 0,
+          "turnover": 0,
+          "vol_ratio": 0,
+          "scores": null,
+          "scores_detail": {
+            "加分": []
+          },
+          "pct_chg_5d": 8,
+          "price": 9.53,
+          "float_mv": 1186000000,
+          "buyable": true,
+          "buyable_note": "未封板，可买入"
+        },
+        {
+          "code": "600263",
+          "name": "路桥建设",
+          "prob": 58.3,
+          "score": 3,
+          "buy_price": 15,
+          "stop_loss": 13.8,
+          "industry": "",
+          "buy_type": "金叉买(B4)",
+          "reasons": {
+            "形态": "MA多头·MACD红柱加长·红3天 · 形态加分 3 分"
+          },
+          "tier": "A",
+          "tier_name": "常规",
+          "共振": null,
+          "buy_rank": 4,
+          "买点等级": "四等",
+          "等级名": "金叉",
+          "is_main": false,
+          "pct": 0,
+          "pct_chg": 0,
+          "turnover": 0,
+          "vol_ratio": 0,
+          "scores": null,
+          "scores_detail": {
+            "加分": []
+          },
+          "pct_chg_5d": 14.3,
+          "price": 16.43,
+          "float_mv": 6706000000,
           "buyable": true,
           "buyable_note": "未封板，可买入"
         }
