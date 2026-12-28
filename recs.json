@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated": "2026-12-25 13:29:41",
-  "count": 56,
+  "updated": "2026-12-28 06:17:19",
+  "count": 57,
   "recs": [
     {
       "date": "20261008",
@@ -2359,29 +2359,20 @@
           "stop_loss": 15.01,
           "industry": "",
           "buy_type": "底背离买(B5)",
-          "reasons": {
-            "形态": "MA多头·MACD红柱加长·红4天 · 形态加分 7 分"
-          },
           "tier": "A",
           "tier_name": "常规",
-          "共振": null,
           "buy_rank": 3,
           "买点等级": "三等",
-          "等级名": "底背离",
           "is_main": false,
           "pct": -3.16,
           "pct_chg": -3.16,
+          "pct_chg_5d": 6.9,
           "turnover": 7.87,
           "vol_ratio": 1.68,
-          "scores": null,
-          "scores_detail": {
-            "加分": []
-          },
-          "pct_chg_5d": 6.9,
           "price": 17.18,
           "float_mv": 5302000000,
           "buyable": true,
-          "buyable_note": "未封板，可买入"
+          "精简": 1
         }
       ]
     },
@@ -6333,6 +6324,111 @@
           "pct_chg_5d": 2.5,
           "price": 7.71,
           "float_mv": 6501000000.000001,
+          "buyable": true,
+          "buyable_note": "未封板，可买入"
+        }
+      ]
+    },
+    {
+      "date": "20261228",
+      "gen_time": "2026-12-28 06:17:19",
+      "picks": [
+        {
+          "code": "603232",
+          "name": "格尔软件",
+          "prob": 61.6,
+          "score": 6,
+          "buy_price": 22.07,
+          "stop_loss": 20.3,
+          "industry": "",
+          "buy_type": "强势延续(B6)",
+          "reasons": {
+            "形态": "MA多头·MACD红柱加长·红2天 · 形态加分 6 分"
+          },
+          "tier": "A",
+          "tier_name": "常规",
+          "共振": null,
+          "buy_rank": 2,
+          "买点等级": "二等",
+          "等级名": "强势延续",
+          "is_main": false,
+          "pct": 5.73,
+          "pct_chg": 5.73,
+          "turnover": 30.21,
+          "vol_ratio": 1.55,
+          "scores": null,
+          "scores_detail": {
+            "加分": []
+          },
+          "pct_chg_5d": 13,
+          "price": 26.03,
+          "float_mv": 6021000000,
+          "buyable": true,
+          "buyable_note": "未封板，可买入"
+        },
+        {
+          "code": "600018",
+          "name": "上港集团",
+          "prob": 58.3,
+          "score": 3,
+          "buy_price": 6.06,
+          "stop_loss": 5.58,
+          "industry": "",
+          "buy_type": "金叉买(B4)",
+          "reasons": {
+            "形态": "MA多头·MACD红柱加长·红3天 · 形态加分 3 分"
+          },
+          "tier": "A",
+          "tier_name": "常规",
+          "共振": null,
+          "buy_rank": 4,
+          "买点等级": "四等",
+          "等级名": "金叉",
+          "is_main": false,
+          "pct": 1.12,
+          "pct_chg": 1.12,
+          "turnover": 0.23,
+          "vol_ratio": 1.21,
+          "scores": null,
+          "scores_detail": {
+            "加分": []
+          },
+          "pct_chg_5d": 6.6,
+          "price": 6.3,
+          "float_mv": 146653000000,
+          "buyable": true,
+          "buyable_note": "未封板，可买入"
+        },
+        {
+          "code": "603159",
+          "name": "上海亚虹",
+          "prob": 58.3,
+          "score": 3,
+          "buy_price": 19.99,
+          "stop_loss": 18.39,
+          "industry": "",
+          "buy_type": "金叉买(B4)",
+          "reasons": {
+            "形态": "MA多头·MACD红柱加长·红2天 · 形态加分 3 分"
+          },
+          "tier": "A",
+          "tier_name": "常规",
+          "共振": null,
+          "buy_rank": 4,
+          "买点等级": "四等",
+          "等级名": "金叉",
+          "is_main": false,
+          "pct": -0.92,
+          "pct_chg": -0.92,
+          "turnover": 3.74,
+          "vol_ratio": 1.18,
+          "scores": null,
+          "scores_detail": {
+            "加分": []
+          },
+          "pct_chg_5d": 5.9,
+          "price": 20.56,
+          "float_mv": 2878000000,
           "buyable": true,
           "buyable_note": "未封板，可买入"
         }
