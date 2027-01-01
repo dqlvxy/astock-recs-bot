@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updated": "2026-12-31 06:17:54",
-  "count": 60,
+  "updated": "2027-01-01 14:49:37",
+  "count": 61,
   "recs": [
     {
       "date": "20261008",
@@ -2623,29 +2623,20 @@
           "stop_loss": 13.8,
           "industry": "",
           "buy_type": "金叉买(B4)",
-          "reasons": {
-            "形态": "MA多头·MACD红柱加长·红3天 · 形态加分 3 分"
-          },
           "tier": "A",
           "tier_name": "常规",
-          "共振": null,
           "buy_rank": 4,
           "买点等级": "四等",
-          "等级名": "金叉",
           "is_main": false,
           "pct": 0,
           "pct_chg": 0,
+          "pct_chg_5d": 14.3,
           "turnover": 0,
           "vol_ratio": 0,
-          "scores": null,
-          "scores_detail": {
-            "加分": []
-          },
-          "pct_chg_5d": 14.3,
           "price": 16.43,
           "float_mv": 6706000000,
           "buyable": true,
-          "buyable_note": "未封板，可买入"
+          "精简": 1
         },
         {
           "code": "600295",
@@ -2656,29 +2647,20 @@
           "stop_loss": 13.94,
           "industry": "",
           "buy_type": "金叉买(B4)",
-          "reasons": {
-            "形态": "MA多头·MACD红柱加长·红1天 · 形态加分 3 分"
-          },
           "tier": "A",
           "tier_name": "常规",
-          "共振": null,
           "buy_rank": 4,
           "买点等级": "四等",
-          "等级名": "金叉",
           "is_main": false,
           "pct": 2.35,
           "pct_chg": 2.35,
+          "pct_chg_5d": 5.3,
           "turnover": 0.49,
           "vol_ratio": 1.39,
-          "scores": null,
-          "scores_detail": {
-            "加分": []
-          },
-          "pct_chg_5d": 5.3,
           "price": 15.69,
           "float_mv": 30997000000.000004,
           "buyable": true,
-          "buyable_note": "未封板，可买入"
+          "精简": 1
         }
       ]
     },
@@ -6795,6 +6777,177 @@
           "pct_chg_5d": 2.6,
           "price": 5.5,
           "float_mv": 7180000000,
+          "buyable": true,
+          "buyable_note": "未封板，可买入"
+        }
+      ]
+    },
+    {
+      "date": "20270101",
+      "gen_time": "2027-01-01 14:49:37",
+      "picks": [
+        {
+          "code": "000020",
+          "name": "深华发Ａ",
+          "prob": 64.9,
+          "score": 9,
+          "buy_price": 9.17,
+          "stop_loss": 8.44,
+          "industry": "",
+          "buy_type": "强势延续(B6)",
+          "reasons": {
+            "形态": "MA多头·MACD红柱加长·红2天 · 形态加分 9 分"
+          },
+          "tier": "A",
+          "tier_name": "常规",
+          "共振": null,
+          "buy_rank": 2,
+          "买点等级": "二等",
+          "等级名": "强势延续",
+          "is_main": false,
+          "pct": 9.22,
+          "pct_chg": 9.22,
+          "turnover": 16.75,
+          "vol_ratio": 4.03,
+          "scores": null,
+          "scores_detail": {
+            "加分": []
+          },
+          "pct_chg_5d": 22.3,
+          "price": 10.54,
+          "float_mv": 1909000000,
+          "buyable": true,
+          "buyable_note": "未封板，可买入"
+        },
+        {
+          "code": "600004",
+          "name": "白云机场",
+          "prob": 58.3,
+          "score": 3,
+          "buy_price": 8.19,
+          "stop_loss": 7.53,
+          "industry": "",
+          "buy_type": "金叉买(B4)",
+          "reasons": {
+            "形态": "MA多头·MACD红柱加长·红1天 · 形态加分 3 分"
+          },
+          "tier": "A",
+          "tier_name": "常规",
+          "共振": null,
+          "buy_rank": 4,
+          "买点等级": "四等",
+          "等级名": "金叉",
+          "is_main": false,
+          "pct": 3.21,
+          "pct_chg": 3.21,
+          "turnover": 0.86,
+          "vol_ratio": 2.42,
+          "scores": null,
+          "scores_detail": {
+            "加分": []
+          },
+          "pct_chg_5d": 3.2,
+          "price": 8.37,
+          "float_mv": 19809000000,
+          "buyable": true,
+          "buyable_note": "未封板，可买入"
+        },
+        {
+          "code": "601390",
+          "name": "中国中铁",
+          "prob": 58.3,
+          "score": 3,
+          "buy_price": 4.41,
+          "stop_loss": 4.06,
+          "industry": "",
+          "buy_type": "金叉买(B4)",
+          "reasons": {
+            "形态": "MA多头·MACD红柱加长·红2天 · 形态加分 3 分"
+          },
+          "tier": "A",
+          "tier_name": "常规",
+          "共振": null,
+          "buy_rank": 4,
+          "买点等级": "四等",
+          "等级名": "金叉",
+          "is_main": false,
+          "pct": 1.57,
+          "pct_chg": 1.57,
+          "turnover": 0.72,
+          "vol_ratio": 1.48,
+          "scores": null,
+          "scores_detail": {
+            "加分": []
+          },
+          "pct_chg_5d": 4.8,
+          "price": 4.54,
+          "float_mv": 92271000000,
+          "buyable": true,
+          "buyable_note": "未封板，可买入"
+        },
+        {
+          "code": "601717",
+          "name": "中创智领",
+          "prob": 58.3,
+          "score": 3,
+          "buy_price": 16.2,
+          "stop_loss": 14.9,
+          "industry": "",
+          "buy_type": "金叉买(B4)",
+          "reasons": {
+            "形态": "MA多头·MACD红柱加长·红2天 · 形态加分 3 分"
+          },
+          "tier": "A",
+          "tier_name": "常规",
+          "共振": null,
+          "buy_rank": 4,
+          "买点等级": "四等",
+          "等级名": "金叉",
+          "is_main": false,
+          "pct": -0.36,
+          "pct_chg": -0.36,
+          "turnover": 0.75,
+          "vol_ratio": 0.89,
+          "scores": null,
+          "scores_detail": {
+            "加分": []
+          },
+          "pct_chg_5d": 5.1,
+          "price": 16.63,
+          "float_mv": 25620000000,
+          "buyable": true,
+          "buyable_note": "未封板，可买入"
+        },
+        {
+          "code": "600827",
+          "name": "百联股份",
+          "prob": 58.3,
+          "score": 3,
+          "buy_price": 7.42,
+          "stop_loss": 6.83,
+          "industry": "",
+          "buy_type": "金叉买(B4)",
+          "reasons": {
+            "形态": "MA多头·MACD红柱加长·红2天 · 形态加分 3 分"
+          },
+          "tier": "A",
+          "tier_name": "常规",
+          "共振": null,
+          "buy_rank": 4,
+          "买点等级": "四等",
+          "等级名": "金叉",
+          "is_main": false,
+          "pct": -0.27,
+          "pct_chg": -0.27,
+          "turnover": 0.49,
+          "vol_ratio": 1.03,
+          "scores": null,
+          "scores_detail": {
+            "加分": []
+          },
+          "pct_chg_5d": 2.3,
+          "price": 7.46,
+          "float_mv": 11969000000,
           "buyable": true,
           "buyable_note": "未封板，可买入"
         }
